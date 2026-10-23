@@ -1,0 +1,8 @@
+{
+  "name": "diagram-buddy",
+  "description": "Turn code, systems and ideas into draw.io diagrams using the draw.io MCP server.",
+  "version": "0.1.2",
+  "author": {
+    "name": "Aaqib Khorasi"
+  }
+}

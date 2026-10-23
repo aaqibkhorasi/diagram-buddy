@@ -1,0 +1,17 @@
+{
+  "name": "diagram-buddy",
+  "owner": {
+    "name": "Aaqib Khorasi"
+  },
+  "metadata": {
+    "description": "Local marketplace for the Diagram Buddy plugin."
+  },
+  "plugins": [
+    {
+      "name": "diagram-buddy",
+      "source": "./plugins/diagram-buddy",
+      "description": "Turn code and ideas into draw.io diagrams using the draw.io MCP server.",
+      "category": "diagrams"
+    }
+  ]
+}
